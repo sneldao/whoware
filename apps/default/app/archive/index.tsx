@@ -5,8 +5,9 @@ import { useIdentity } from "@/hooks/use-identity";
 import { Ionicons } from "@expo/vector-icons";
 import { useQuery } from "convex/react";
 import { Link } from "expo-router";
-import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { REDDIT_COMMUNITY_URL } from "@/lib/reddit-dossiers";
 
 export default function ArchiveScreen() {
   const insets = useSafeAreaInsets();
@@ -24,6 +25,16 @@ export default function ArchiveScreen() {
         <Text style={styles.subhead}>
           Past investigations. Identities revealed. Your results preserved.
         </Text>
+
+        <View style={styles.redditBridge}>
+          <View style={styles.redditBridgeCopy}>
+            <Text style={styles.redditBridgeTitle}>Reddit daily ritual</Text>
+            <Text style={styles.redditBridgeText}>Play the communal file, compare restraint, and join spoiler-safe theories on Reddit.</Text>
+          </View>
+          <Pressable style={styles.redditBridgeButton} onPress={() => void Linking.openURL(REDDIT_COMMUNITY_URL)}>
+            <Text style={styles.redditBridgeButtonText}>Open</Text>
+          </Pressable>
+        </View>
 
         {closed.length === 0 ? (
           <View style={styles.emptyState}>
@@ -162,6 +173,44 @@ const styles = StyleSheet.create({
     fontSize: 14,
     fontWeight: "600",
     marginBottom: 8,
+  },
+  redditBridge: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 14,
+    padding: 15,
+    borderRadius: 20,
+    borderCurve: "continuous",
+    backgroundColor: theme.accentAlpha6,
+    borderWidth: 1,
+    borderColor: theme.accentAlpha15,
+  },
+  redditBridgeCopy: {
+    flex: 1,
+    gap: 3,
+  },
+  redditBridgeTitle: {
+    color: theme.ink,
+    fontSize: 14,
+    fontWeight: "900",
+  },
+  redditBridgeText: {
+    color: theme.inkAlpha60,
+    fontSize: 12,
+    lineHeight: 18,
+  },
+  redditBridgeButton: {
+    paddingHorizontal: 14,
+    paddingVertical: 9,
+    borderRadius: 999,
+    backgroundColor: theme.accent,
+  },
+  redditBridgeButtonText: {
+    color: theme.inkOnAccent,
+    fontSize: 11,
+    fontWeight: "900",
+    letterSpacing: 0.5,
+    textTransform: "uppercase",
   },
   list: {
     gap: 12,

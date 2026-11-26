@@ -39,6 +39,10 @@ WhoWare is a daily history guessing game where you step into a 3D memory scene, 
 - **On-chain verification** — score NFTs and streak tokens minted on Mantle Sepolia for tamper-proof leaderboards
 - **x402 archive paywall** — closed episodes' rich content (scenes, hotspots, ambient text) unlocks via USDC payment on Polygon Amoy, verified on-chain. Episode summaries (figure name, era, region, difficulty, tags, scene count) are freely accessible to any visitor.
 
+## Reddit flywheel
+
+The Reddit Devvit edition is the daily communal ritual and discussion layer; this web/mobile edition is intended to own archival depth, long-term identity, voting, and eventually curated creation. The cross-platform product contract lives in [`plans/reddit-web-flywheel.plan.md`](./plans/reddit-web-flywheel.plan.md). The first bridge is live in code as spoiler-aware `/reddit/[slug]` dossiers for the initial curated Reddit files, with reciprocal links back to the Reddit community.
+
 ## Architecture
 
 ```
