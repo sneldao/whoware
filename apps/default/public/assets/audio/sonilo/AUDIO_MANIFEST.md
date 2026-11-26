@@ -68,6 +68,29 @@ loudness-normalized (SFX −16 LUFS / music −18 LUFS / ambience −30 LUFS, TP
 ### music/title_ambient (60s)
 - prompt: `atmospheric title screen music: ethereal soft pads with distant piano notes, timeless quiet mystery, very gentle, no vocals, loopable`
 
+## Integration design — how this bank is meant to be played
+
+**Near-silence is a feature.** This is a deduction game; the mystery-audio
+research behind this bank is unanimous that tension comes from quiet beds plus
+*unpredictable* sparse events, not dense loops. Mix the era beds low — barely
+present, felt more than heard.
+
+**Era lookup**: each room/date maps to its bed — `era_victorian_study`,
+`era_wartime_office`, `era_renaissance_workshop`, `era_1920s_street`,
+`era_artist_studio_paris`, `era_polar_expedition`, `era_ancient_scriptorium`,
+`era_space_lab`. Crossfade 3–5s when the scene changes; never hard-cut a bed.
+
+**The sprinkle layer**: `shot_floorboard_creak`, `shot_clock_chime`,
+`shot_door_close`, `shot_page_turn`, `shot_quill_scratch` fire on a randomized
+timer (every 30–90s, jittered) regardless of era — they are cross-era. The
+unpredictability is the point: do not quantize them to a fixed interval.
+
+**Functional stingers**: `stinger_whisper` when a memory surfaces;
+`stinger_correct` / `stinger_wrong` on deduction attempts (correct = warm
+resolution, wrong = soft negative, never punishing); `stinger_reveal_memory`
+for the daily reveal. `main_theme` for the title/entry; `title_ambient` as the
+menu bed.
+
 ## Provenance & license
 
 - Generated 2026-11-26 under the Sonilo Pro trial on the papaandthejimjams@gmail.com account.
