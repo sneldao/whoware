@@ -250,3 +250,17 @@ packages/backend/convex/
 - `packages/backend/convex/props.test.ts` — prop registry tests
 - `apps/default/components/shared/error-boundary.tsx` — crash-boundary for 3D + on-chain + leaderboard render paths (Phase 2.1)
 - `apps/default/lib/scene-quality.ts` — adaptive 3D/2D capability detection (Phase 2.1)
+
+## Fuser backplates (17 Nov)
+
+Three Fuser-generated interior stills are registered in `sceneImageSources`
+(`library`, `greenhouse`, `rooftopNight`) with files at
+`assets/images/whoware-memory-*.jpg`. They were generated through the Fuser
+studio canvas (Gemini Nano Banana 2 Lite), normalized to 1536×1024, and encoded
+as JPEG to match the existing memory-image dimensions without adding megabytes
+of photographic PNG payload. Library and greenhouse were cropped from portrait
+source plates; rooftopNight was salvaged by cropping the coherent middle panel
+of a stacked three-panel source image. Caveat: they are stylized mood plates,
+NOT true-equirect — fine for the 2D scene, but a real skybox deployment should
+reproject or swap them for proper 2:1 equirects. Raw Fuser staging remains
+local and ignored under `assets/fuser/`.

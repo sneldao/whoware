@@ -5,6 +5,11 @@ import broadcastMemory from "../../../../assets/images/whoware-memory-broadcast.
 import commonsMemory from "../../../../assets/images/whoware-memory-commons.png";
 import officeMemory from "../../../../assets/images/whoware-memory-office.png";
 import warRoomsMemory from "../../../../assets/images/whoware-memory-war-rooms.png";
+// Fuser-generated mood plates — stylized interior stills, not true-equirect;
+// fine for the 2D scene, but reproject or replace before calibrated skybox use.
+import libraryMemory from "../../../../assets/images/whoware-memory-library.jpg";
+import greenhouseMemory from "../../../../assets/images/whoware-memory-greenhouse.jpg";
+import rooftopNightMemory from "../../../../assets/images/whoware-memory-rooftop-night.jpg";
 
 export const sceneImageSources = {
   bedroom: bedroomMemory,
@@ -12,9 +17,21 @@ export const sceneImageSources = {
   commons: commonsMemory,
   office: officeMemory,
   warRooms: warRoomsMemory,
+  library: libraryMemory,
+  greenhouse: greenhouseMemory,
+  rooftopNight: rooftopNightMemory,
 } satisfies Record<string, ImageSourcePropType>;
 
-export const fallbackImageKeys = ["bedroom", "warRooms", "office", "commons", "broadcast"] as const;
+export const fallbackImageKeys = [
+  "bedroom",
+  "warRooms",
+  "office",
+  "commons",
+  "broadcast",
+  "library",
+  "greenhouse",
+  "rooftopNight",
+] as const;
 
 export type SceneImageKey = keyof typeof sceneImageSources;
 

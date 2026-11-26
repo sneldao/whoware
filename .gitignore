@@ -54,6 +54,12 @@ scripts/
 # local video projects and renders
 videos/
 
+# machine-local app registration/cache state
+anna/*/.anna/
+
+# raw generated-asset staging; ship curated finals from assets/images/
+assets/fuser/
+
 # Lock files — bun.lock IS committed so Vercel installs resolve exactly
 # like local (bun 1.3's isolated node_modules/.bun layout breaks phantom deps)
 *.lockb
