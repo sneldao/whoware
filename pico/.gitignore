@@ -1,0 +1,95 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+
+# >>> pico-cli managed: do not edit >>>
+/.agents/skills/pico-spatial-app-designer/
+/.agents/skills/porting-android-app/
+/.agents/skills/scene-inspector/
+/.agents/skills/spatial-accessibility/
+/.agents/skills/spatial-app-dev-workflow/
+/.agents/skills/spatial-app-onboarding/
+/.agents/skills/spatial-app-performance-analysis/
+/.agents/skills/spatial-app-performance-workflow/
+/.agents/skills/spatial-bundle-scene-reader/
+/.agents/skills/spatial-design-to-app/
+/.agents/skills/spatial-editor/
+/.agents/skills/spatial-quality-review/
+/.agents/skills/spatial-sdk-guideline/
+/.agents/skills/spatial-sdk-scene-builder/
+/.agents/skills/spatial-sdk-update/
+/.agents/skills/spatialml-debugging/
+/.agents/skills/spatialml/
+/.agents/skills/threejs-to-spatial/
+/.claude/skills/pico-spatial-app-designer/
+/.claude/skills/porting-android-app/
+/.claude/skills/scene-inspector/
+/.claude/skills/spatial-accessibility/
+/.claude/skills/spatial-app-dev-workflow/
+/.claude/skills/spatial-app-onboarding/
+/.claude/skills/spatial-app-performance-analysis/
+/.claude/skills/spatial-app-performance-workflow/
+/.claude/skills/spatial-bundle-scene-reader/
+/.claude/skills/spatial-design-to-app/
+/.claude/skills/spatial-editor/
+/.claude/skills/spatial-quality-review/
+/.claude/skills/spatial-sdk-guideline/
+/.claude/skills/spatial-sdk-scene-builder/
+/.claude/skills/spatial-sdk-update/
+/.claude/skills/spatialml-debugging/
+/.claude/skills/spatialml/
+/.claude/skills/threejs-to-spatial/
+/.cursor/skills/pico-spatial-app-designer/
+/.cursor/skills/porting-android-app/
+/.cursor/skills/scene-inspector/
+/.cursor/skills/spatial-accessibility/
+/.cursor/skills/spatial-app-dev-workflow/
+/.cursor/skills/spatial-app-onboarding/
+/.cursor/skills/spatial-app-performance-analysis/
+/.cursor/skills/spatial-app-performance-workflow/
+/.cursor/skills/spatial-bundle-scene-reader/
+/.cursor/skills/spatial-design-to-app/
+/.cursor/skills/spatial-editor/
+/.cursor/skills/spatial-quality-review/
+/.cursor/skills/spatial-sdk-guideline/
+/.cursor/skills/spatial-sdk-scene-builder/
+/.cursor/skills/spatial-sdk-update/
+/.cursor/skills/spatialml-debugging/
+/.cursor/skills/spatialml/
+/.cursor/skills/threejs-to-spatial/
+/PICO-SPATIAL-AGENTIC-TOOLS.AGENTS.md
+/.pico-env.json
+/.pico/
+/.pico-setup-resources.*.tmp/
+# <<< pico-cli managed <<<
