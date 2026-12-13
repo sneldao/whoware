@@ -7,6 +7,9 @@
 > (portal suite → GitHub App → PR trigger), the PR to cut, and an evidence block.
 > **3D roadmap:** see [`3D-PLAN.md`](./3D-PLAN.md)
 > **On-chain vision:** see [`ONCHAIN-VISION.md`](./ONCHAIN-VISION.md)
+> **Zama Season 5:** see [`ZAMA-SEASON-5.md`](./ZAMA-SEASON-5.md) — additive
+> Ethereum Sepolia FHEVM competitive-seal rail alongside the existing Inco and
+> commit-reveal paths.
 > **Treasury wallet:** see [`TREASURY.md`](./TREASURY.md)
 > **Anna App port:** see [`ANNA.md`](./ANNA.md) and [`anna/whoware/`](./anna/whoware/) —
 > a schema-2 Anna Marketplace App built from the same episode data, with no
@@ -247,6 +250,38 @@ relationships, episode detail, archive content, player history) are gated by
 `revealGating.ts`: the answer is served only once the episode is closed or the
 caller's run is solved/exhausted. Guess feedback (`runs.getRunGuesses`) is
 scoped to the caller's own run and never includes the episode's figure.
+
+## PICO Spatial app (`pico/`)
+
+A native PICO Spatial SDK port of the daily memory room — step *inside* the
+episode instead of orbiting it. Kotlin + Jetpack Compose, Spatial SDK 6.3.4,
+volumetric window (`com.whoware.atlas`). The web scene schema (~51 procedural
+prop kinds, lighting rig, clue/hotspot model) is ported to Kotlin in
+`pico/app/src/main/java/com/whoware/atlas/scene/`; clue props are tappable via
+`InteractableComponent` + `detectSpatialTapGesture`, and the guess loop runs in
+a Compose overlay panel.
+
+**Build** (JDK 17+, Android SDK with `platforms;android-35`):
+
+```bash
+cd pico
+./gradlew :app:assembleDebug   # → app/build/outputs/apk/debug/app-debug.apk
+```
+
+`local.properties` needs `sdk.dir` and `spatial.tools.dir` (PICO_HOME). CI runs
+the same task on every push via `.github/workflows/pico-build.yml`.
+
+**Run** — install on a PICO OS 6 headset or the PICO Emulator (macOS/Windows
+only; see `pico/` agent skills for `pico-cli emulator` setup):
+
+```bash
+adb install pico/app/build/outputs/apk/debug/app-debug.apk
+```
+
+A debug APK is also attached to the
+[`pico-v0.1.0` GitHub release](https://github.com/sneldao/whoware/releases/tag/pico-v0.1.0).
+In-app: look at a glowing clue prop and tap it (hand/controller ray) to open its
+inspection card, then pick a guess from the four options.
 
 ## Core principles
 
